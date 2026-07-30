@@ -1,0 +1,12 @@
+{
+  "name": "aergonaut",
+  "owner": {
+    "name": "Chris Fung",
+    "email": "aergonaut@gmail.com"
+  },
+  "metadata": {
+    "description": "Chris Fung's personal Claude Code plugin marketplace",
+    "version": "0.1.0"
+  },
+  "plugins": []
+}
